@@ -1,0 +1,11 @@
+{
+  "name": "invento-voice-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "node scripts/dev.mjs", "dev:web": "vite --host 127.0.0.1", "setup": "cd backend && ../.venv/bin/python -m app.setup", "build": "tsc -b && vite build", "api": "cd backend && ../.venv/bin/python -m app.serve", "db:migrate": "cd backend && ../.venv/bin/alembic upgrade head", "db:seed": "cd backend && ../.venv/bin/python -m app.seed", "test:api": "cd backend && ../.venv/bin/pytest -q"},
+  "dependencies": {
+    "@vitejs/plugin-react": "latest", "lucide-react": "latest", "react": "latest", "react-dom": "latest", "typescript": "latest", "vite": "latest"
+  },
+  "devDependencies": {"@types/react": "latest", "@types/react-dom": "latest"}
+}

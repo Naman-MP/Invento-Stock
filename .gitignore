@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+backend/.venv/
+backend/.env
+.env
+.env.local
+backend/*.db
+backend/tests/*.db
+__pycache__/
+.pytest_cache/
